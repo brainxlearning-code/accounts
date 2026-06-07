@@ -1,0 +1,564 @@
+[
+  {
+    "id": "4aed4504-0299-4668-8a78-9217e3ac377f",
+    "business_id": "d5b1b00b-9e9d-4725-a7e6-aaac34870fa0",
+    "code": "1000",
+    "name": "Cash",
+    "type": "asset",
+    "parent_id": null,
+    "tags": [],
+    "opening_balance_minor": 0,
+    "is_active": true,
+    "created_at": "2026-05-29T08:30:04.866483+00:00"
+  },
+  {
+    "id": "94cc4dc6-ebb4-4856-92e9-5198727ba2e7",
+    "business_id": "d5b1b00b-9e9d-4725-a7e6-aaac34870fa0",
+    "code": "1010",
+    "name": "Bank Account",
+    "type": "asset",
+    "parent_id": null,
+    "tags": [],
+    "opening_balance_minor": 0,
+    "is_active": true,
+    "created_at": "2026-05-29T08:30:04.866959+00:00"
+  },
+  {
+    "id": "09b95133-5d8f-4108-ba4b-1ea8a70a79ac",
+    "business_id": "d5b1b00b-9e9d-4725-a7e6-aaac34870fa0",
+    "code": "1100",
+    "name": "Accounts Receivable",
+    "type": "asset",
+    "parent_id": null,
+    "tags": [],
+    "opening_balance_minor": 0,
+    "is_active": true,
+    "created_at": "2026-05-29T08:30:04.867227+00:00"
+  },
+  {
+    "id": "beffd720-cef0-4f91-9f32-941977f108b6",
+    "business_id": "d5b1b00b-9e9d-4725-a7e6-aaac34870fa0",
+    "code": "1200",
+    "name": "Inventory",
+    "type": "asset",
+    "parent_id": null,
+    "tags": [],
+    "opening_balance_minor": 0,
+    "is_active": true,
+    "created_at": "2026-05-29T08:30:04.867472+00:00"
+  },
+  {
+    "id": "72265549-1030-4272-8e82-503a9073c919",
+    "business_id": "d5b1b00b-9e9d-4725-a7e6-aaac34870fa0",
+    "code": "1300",
+    "name": "GST Input Credit",
+    "type": "asset",
+    "parent_id": null,
+    "tags": [],
+    "opening_balance_minor": 0,
+    "is_active": true,
+    "created_at": "2026-05-29T08:30:04.867837+00:00"
+  },
+  {
+    "id": "d25748cb-ed6f-49d0-a872-8638dda08017",
+    "business_id": "d5b1b00b-9e9d-4725-a7e6-aaac34870fa0",
+    "code": "1500",
+    "name": "Fixed Assets",
+    "type": "asset",
+    "parent_id": null,
+    "tags": [],
+    "opening_balance_minor": 0,
+    "is_active": true,
+    "created_at": "2026-05-29T08:30:04.868075+00:00"
+  },
+  {
+    "id": "afc8368d-6dc3-4987-8235-13b22c812b70",
+    "business_id": "d5b1b00b-9e9d-4725-a7e6-aaac34870fa0",
+    "code": "2000",
+    "name": "Accounts Payable",
+    "type": "liability",
+    "parent_id": null,
+    "tags": [],
+    "opening_balance_minor": 0,
+    "is_active": true,
+    "created_at": "2026-05-29T08:30:04.868318+00:00"
+  },
+  {
+    "id": "9d4f8fe4-7b66-4ca0-8ae0-98eeb88b81e8",
+    "business_id": "d5b1b00b-9e9d-4725-a7e6-aaac34870fa0",
+    "code": "2100",
+    "name": "Taxes Payable",
+    "type": "liability",
+    "parent_id": null,
+    "tags": [],
+    "opening_balance_minor": 0,
+    "is_active": true,
+    "created_at": "2026-05-29T08:30:04.868565+00:00"
+  },
+  {
+    "id": "3513b6b4-f788-430a-b317-f71e5abc2cff",
+    "business_id": "d5b1b00b-9e9d-4725-a7e6-aaac34870fa0",
+    "code": "2110",
+    "name": "GST Payable",
+    "type": "liability",
+    "parent_id": "9d4f8fe4-7b66-4ca0-8ae0-98eeb88b81e8",
+    "tags": [],
+    "opening_balance_minor": 0,
+    "is_active": true,
+    "created_at": "2026-05-29T08:30:04.868845+00:00"
+  },
+  {
+    "id": "6111eed0-1fde-4073-9741-a64f306183dc",
+    "business_id": "d5b1b00b-9e9d-4725-a7e6-aaac34870fa0",
+    "code": "2200",
+    "name": "Loans Payable",
+    "type": "liability",
+    "parent_id": null,
+    "tags": [],
+    "opening_balance_minor": 0,
+    "is_active": true,
+    "created_at": "2026-05-29T08:30:04.869264+00:00"
+  },
+  {
+    "id": "c7f65e8c-c378-4afa-91af-64b6164cf2b1",
+    "business_id": "d5b1b00b-9e9d-4725-a7e6-aaac34870fa0",
+    "code": "3000",
+    "name": "Owner's Capital",
+    "type": "equity",
+    "parent_id": null,
+    "tags": [],
+    "opening_balance_minor": 0,
+    "is_active": true,
+    "created_at": "2026-05-29T08:30:04.869597+00:00"
+  },
+  {
+    "id": "1116defc-cf7a-4028-9b15-001804df7f5c",
+    "business_id": "d5b1b00b-9e9d-4725-a7e6-aaac34870fa0",
+    "code": "3100",
+    "name": "Owner's Drawings",
+    "type": "equity",
+    "parent_id": null,
+    "tags": [],
+    "opening_balance_minor": 0,
+    "is_active": true,
+    "created_at": "2026-05-29T08:30:04.869931+00:00"
+  },
+  {
+    "id": "fe2bce41-749a-461e-99b8-a689c8f2cd49",
+    "business_id": "d5b1b00b-9e9d-4725-a7e6-aaac34870fa0",
+    "code": "3200",
+    "name": "Retained Earnings",
+    "type": "equity",
+    "parent_id": null,
+    "tags": [],
+    "opening_balance_minor": 0,
+    "is_active": true,
+    "created_at": "2026-05-29T08:30:04.870254+00:00"
+  },
+  {
+    "id": "a0fc3120-7d7f-481c-8e6e-83e4b37fd876",
+    "business_id": "d5b1b00b-9e9d-4725-a7e6-aaac34870fa0",
+    "code": "4000",
+    "name": "Sales Revenue",
+    "type": "income",
+    "parent_id": null,
+    "tags": [],
+    "opening_balance_minor": 0,
+    "is_active": true,
+    "created_at": "2026-05-29T08:30:04.870593+00:00"
+  },
+  {
+    "id": "c597b5bf-b72e-4b03-8a27-12754ffe2cf0",
+    "business_id": "d5b1b00b-9e9d-4725-a7e6-aaac34870fa0",
+    "code": "4100",
+    "name": "Other Income",
+    "type": "income",
+    "parent_id": null,
+    "tags": [],
+    "opening_balance_minor": 0,
+    "is_active": true,
+    "created_at": "2026-05-29T08:30:04.870924+00:00"
+  },
+  {
+    "id": "83a96d40-b72f-48b0-90e5-13c1e75a05b1",
+    "business_id": "d5b1b00b-9e9d-4725-a7e6-aaac34870fa0",
+    "code": "5000",
+    "name": "Cost of Goods Sold",
+    "type": "cogs",
+    "parent_id": null,
+    "tags": [],
+    "opening_balance_minor": 0,
+    "is_active": true,
+    "created_at": "2026-05-29T08:30:04.871388+00:00"
+  },
+  {
+    "id": "18fee2ac-b6eb-443c-b235-f9f4140d8e97",
+    "business_id": "d5b1b00b-9e9d-4725-a7e6-aaac34870fa0",
+    "code": "6000",
+    "name": "Rent",
+    "type": "expense",
+    "parent_id": null,
+    "tags": [
+      "tax-deductible"
+    ],
+    "opening_balance_minor": 0,
+    "is_active": true,
+    "created_at": "2026-05-29T08:30:04.871867+00:00"
+  },
+  {
+    "id": "19253d82-9022-4cb8-9192-e7261f10ca79",
+    "business_id": "d5b1b00b-9e9d-4725-a7e6-aaac34870fa0",
+    "code": "6100",
+    "name": "Salaries & Wages",
+    "type": "expense",
+    "parent_id": null,
+    "tags": [
+      "tax-deductible"
+    ],
+    "opening_balance_minor": 0,
+    "is_active": true,
+    "created_at": "2026-05-29T08:30:04.872303+00:00"
+  },
+  {
+    "id": "e9886ad2-0e67-430a-959e-1cd301abfdc3",
+    "business_id": "d5b1b00b-9e9d-4725-a7e6-aaac34870fa0",
+    "code": "6200",
+    "name": "Utilities",
+    "type": "expense",
+    "parent_id": null,
+    "tags": [
+      "tax-deductible",
+      "recurring"
+    ],
+    "opening_balance_minor": 0,
+    "is_active": true,
+    "created_at": "2026-05-29T08:30:04.872715+00:00"
+  },
+  {
+    "id": "4bc142d1-ec03-4426-a5e0-951da1153392",
+    "business_id": "d5b1b00b-9e9d-4725-a7e6-aaac34870fa0",
+    "code": "6300",
+    "name": "Office Supplies",
+    "type": "expense",
+    "parent_id": null,
+    "tags": [
+      "tax-deductible"
+    ],
+    "opening_balance_minor": 0,
+    "is_active": true,
+    "created_at": "2026-05-29T08:30:04.873159+00:00"
+  },
+  {
+    "id": "968d9514-883b-46c4-880f-177ff1d115f6",
+    "business_id": "d5b1b00b-9e9d-4725-a7e6-aaac34870fa0",
+    "code": "6400",
+    "name": "Marketing",
+    "type": "expense",
+    "parent_id": null,
+    "tags": [
+      "tax-deductible"
+    ],
+    "opening_balance_minor": 0,
+    "is_active": true,
+    "created_at": "2026-05-29T08:30:04.873626+00:00"
+  },
+  {
+    "id": "d7bf7118-510d-42cb-a7e7-f5874ab92914",
+    "business_id": "d5b1b00b-9e9d-4725-a7e6-aaac34870fa0",
+    "code": "6500",
+    "name": "Bank Charges",
+    "type": "expense",
+    "parent_id": null,
+    "tags": [],
+    "opening_balance_minor": 0,
+    "is_active": true,
+    "created_at": "2026-05-29T08:30:04.874234+00:00"
+  },
+  {
+    "id": "db919da2-a2fd-42a5-a99d-79121bb37359",
+    "business_id": "a4c05993-d112-40b1-81c3-378003a16530",
+    "code": "1000",
+    "name": "Cash",
+    "type": "asset",
+    "parent_id": null,
+    "tags": [],
+    "opening_balance_minor": 0,
+    "is_active": true,
+    "created_at": "2026-05-29T08:30:04.874777+00:00"
+  },
+  {
+    "id": "386625ed-d780-46a5-b510-a0ee91c830fb",
+    "business_id": "a4c05993-d112-40b1-81c3-378003a16530",
+    "code": "1010",
+    "name": "Bank Account",
+    "type": "asset",
+    "parent_id": null,
+    "tags": [],
+    "opening_balance_minor": 0,
+    "is_active": true,
+    "created_at": "2026-05-29T08:30:04.875346+00:00"
+  },
+  {
+    "id": "129a44f8-af7d-479f-9ac0-2a41234f8a0a",
+    "business_id": "a4c05993-d112-40b1-81c3-378003a16530",
+    "code": "1100",
+    "name": "Accounts Receivable",
+    "type": "asset",
+    "parent_id": null,
+    "tags": [],
+    "opening_balance_minor": 0,
+    "is_active": true,
+    "created_at": "2026-05-29T08:30:04.875891+00:00"
+  },
+  {
+    "id": "49927fbc-3160-45dd-b32e-b498b67d99ad",
+    "business_id": "a4c05993-d112-40b1-81c3-378003a16530",
+    "code": "1200",
+    "name": "Inventory",
+    "type": "asset",
+    "parent_id": null,
+    "tags": [],
+    "opening_balance_minor": 0,
+    "is_active": true,
+    "created_at": "2026-05-29T08:30:04.876386+00:00"
+  },
+  {
+    "id": "43ef6b33-1171-451f-8efe-8fbbb687108d",
+    "business_id": "a4c05993-d112-40b1-81c3-378003a16530",
+    "code": "1300",
+    "name": "VAT Input",
+    "type": "asset",
+    "parent_id": null,
+    "tags": [],
+    "opening_balance_minor": 0,
+    "is_active": true,
+    "created_at": "2026-05-29T08:30:04.876867+00:00"
+  },
+  {
+    "id": "81fc1efd-ec49-4c26-84e9-2aff318a04bb",
+    "business_id": "a4c05993-d112-40b1-81c3-378003a16530",
+    "code": "1500",
+    "name": "Fixed Assets",
+    "type": "asset",
+    "parent_id": null,
+    "tags": [],
+    "opening_balance_minor": 0,
+    "is_active": true,
+    "created_at": "2026-05-29T08:30:04.877344+00:00"
+  },
+  {
+    "id": "461e5b87-6926-4e38-a9e0-6a9cba39805c",
+    "business_id": "a4c05993-d112-40b1-81c3-378003a16530",
+    "code": "2000",
+    "name": "Accounts Payable",
+    "type": "liability",
+    "parent_id": null,
+    "tags": [],
+    "opening_balance_minor": 0,
+    "is_active": true,
+    "created_at": "2026-05-29T08:30:04.877837+00:00"
+  },
+  {
+    "id": "f0d92924-cecb-45d2-b4c1-991ad71bd2f7",
+    "business_id": "a4c05993-d112-40b1-81c3-378003a16530",
+    "code": "2100",
+    "name": "Taxes Payable",
+    "type": "liability",
+    "parent_id": null,
+    "tags": [],
+    "opening_balance_minor": 0,
+    "is_active": true,
+    "created_at": "2026-05-29T08:30:04.878302+00:00"
+  },
+  {
+    "id": "cfa0008d-ca53-45ce-805a-11172d1683a9",
+    "business_id": "a4c05993-d112-40b1-81c3-378003a16530",
+    "code": "2110",
+    "name": "VAT Payable",
+    "type": "liability",
+    "parent_id": "f0d92924-cecb-45d2-b4c1-991ad71bd2f7",
+    "tags": [],
+    "opening_balance_minor": 0,
+    "is_active": true,
+    "created_at": "2026-05-29T08:30:04.878805+00:00"
+  },
+  {
+    "id": "94748284-8053-44d7-baa6-f5ff41a9bfd8",
+    "business_id": "a4c05993-d112-40b1-81c3-378003a16530",
+    "code": "2200",
+    "name": "Loans Payable",
+    "type": "liability",
+    "parent_id": null,
+    "tags": [],
+    "opening_balance_minor": 0,
+    "is_active": true,
+    "created_at": "2026-05-29T08:30:04.879295+00:00"
+  },
+  {
+    "id": "099ddd90-a7ad-431a-acf0-ef48ba6cf524",
+    "business_id": "a4c05993-d112-40b1-81c3-378003a16530",
+    "code": "3000",
+    "name": "Owner's Capital",
+    "type": "equity",
+    "parent_id": null,
+    "tags": [],
+    "opening_balance_minor": 0,
+    "is_active": true,
+    "created_at": "2026-05-29T08:30:04.879792+00:00"
+  },
+  {
+    "id": "dbf93235-7ce3-4ac5-a7d9-2a36fac4f64d",
+    "business_id": "a4c05993-d112-40b1-81c3-378003a16530",
+    "code": "3100",
+    "name": "Owner's Drawings",
+    "type": "equity",
+    "parent_id": null,
+    "tags": [],
+    "opening_balance_minor": 0,
+    "is_active": true,
+    "created_at": "2026-05-29T08:30:04.880335+00:00"
+  },
+  {
+    "id": "54ff1a89-211f-4cba-9569-ad463f43db73",
+    "business_id": "a4c05993-d112-40b1-81c3-378003a16530",
+    "code": "3200",
+    "name": "Retained Earnings",
+    "type": "equity",
+    "parent_id": null,
+    "tags": [],
+    "opening_balance_minor": 0,
+    "is_active": true,
+    "created_at": "2026-05-29T08:30:04.880869+00:00"
+  },
+  {
+    "id": "4d59e9db-941a-417b-b9df-9110a17d3456",
+    "business_id": "a4c05993-d112-40b1-81c3-378003a16530",
+    "code": "4000",
+    "name": "Sales Revenue",
+    "type": "income",
+    "parent_id": null,
+    "tags": [],
+    "opening_balance_minor": 0,
+    "is_active": true,
+    "created_at": "2026-05-29T08:30:04.881427+00:00"
+  },
+  {
+    "id": "3db3b3fe-d8a1-497c-8b90-58942431af54",
+    "business_id": "a4c05993-d112-40b1-81c3-378003a16530",
+    "code": "4100",
+    "name": "Other Income",
+    "type": "income",
+    "parent_id": null,
+    "tags": [],
+    "opening_balance_minor": 0,
+    "is_active": true,
+    "created_at": "2026-05-29T08:30:04.882013+00:00"
+  },
+  {
+    "id": "3f90a768-e307-4d11-b363-e758035ce1cc",
+    "business_id": "a4c05993-d112-40b1-81c3-378003a16530",
+    "code": "5000",
+    "name": "Cost of Goods Sold",
+    "type": "cogs",
+    "parent_id": null,
+    "tags": [],
+    "opening_balance_minor": 0,
+    "is_active": true,
+    "created_at": "2026-05-29T08:30:04.882568+00:00"
+  },
+  {
+    "id": "33f35e4c-1b4b-4b1b-a1fb-615e76f0cfcd",
+    "business_id": "a4c05993-d112-40b1-81c3-378003a16530",
+    "code": "6000",
+    "name": "Rent",
+    "type": "expense",
+    "parent_id": null,
+    "tags": [
+      "tax-deductible"
+    ],
+    "opening_balance_minor": 0,
+    "is_active": true,
+    "created_at": "2026-05-29T08:30:04.883090+00:00"
+  },
+  {
+    "id": "c91db244-73f6-4f00-a259-1109b1b00605",
+    "business_id": "a4c05993-d112-40b1-81c3-378003a16530",
+    "code": "6100",
+    "name": "Salaries & Wages",
+    "type": "expense",
+    "parent_id": null,
+    "tags": [
+      "tax-deductible"
+    ],
+    "opening_balance_minor": 0,
+    "is_active": true,
+    "created_at": "2026-05-29T08:30:04.883639+00:00"
+  },
+  {
+    "id": "9895c0f9-01be-42b0-b97e-840a4b512d61",
+    "business_id": "a4c05993-d112-40b1-81c3-378003a16530",
+    "code": "6200",
+    "name": "Utilities",
+    "type": "expense",
+    "parent_id": null,
+    "tags": [
+      "tax-deductible",
+      "recurring"
+    ],
+    "opening_balance_minor": 0,
+    "is_active": true,
+    "created_at": "2026-05-29T08:30:04.884214+00:00"
+  },
+  {
+    "id": "9679cb20-ca4d-4d68-9e02-84fbb5b67945",
+    "business_id": "a4c05993-d112-40b1-81c3-378003a16530",
+    "code": "6300",
+    "name": "Office Supplies",
+    "type": "expense",
+    "parent_id": null,
+    "tags": [
+      "tax-deductible"
+    ],
+    "opening_balance_minor": 0,
+    "is_active": true,
+    "created_at": "2026-05-29T08:30:04.884771+00:00"
+  },
+  {
+    "id": "bc5058b3-6fa2-4ead-a7a4-714978a08f40",
+    "business_id": "a4c05993-d112-40b1-81c3-378003a16530",
+    "code": "6400",
+    "name": "Marketing",
+    "type": "expense",
+    "parent_id": null,
+    "tags": [
+      "tax-deductible"
+    ],
+    "opening_balance_minor": 0,
+    "is_active": true,
+    "created_at": "2026-05-29T08:30:04.885326+00:00"
+  },
+  {
+    "id": "3a92e25b-1077-48e3-bf17-2e3ed49bea12",
+    "business_id": "a4c05993-d112-40b1-81c3-378003a16530",
+    "code": "6500",
+    "name": "Bank Charges",
+    "type": "expense",
+    "parent_id": null,
+    "tags": [],
+    "opening_balance_minor": 0,
+    "is_active": true,
+    "created_at": "2026-05-29T08:30:04.885882+00:00"
+  },
+  {
+    "id": "d033c36d-e132-49ce-88f1-e0c8f336f817",
+    "business_id": "d5b1b00b-9e9d-4725-a7e6-aaac34870fa0",
+    "code": "2001",
+    "name": "A/P - Vendors",
+    "type": "liability",
+    "parent_id": "afc8368d-6dc3-4987-8235-13b22c812b70",
+    "tags": [],
+    "opening_balance_minor": 0,
+    "is_active": true,
+    "created_at": "2026-05-29T08:30:30.879074+00:00"
+  }
+]
